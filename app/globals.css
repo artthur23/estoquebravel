@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --surface: #1e293b;
+  --surface-foreground: #f8fafc;
+  --primary: #5d87ff;
+  --primary-foreground: #ffffff;
+  --success: #13deb9;
+  --success-foreground: #ffffff;
+  --warning: #ffae1f;
+  --warning-foreground: #ffffff;
+  --danger: #fa896b;
+  --danger-foreground: #ffffff;
+  --default: #1e293b;
+  --default-foreground: #94a3b8;
+  --content1: #1e293b;
+  --content2: #172033;
+  --content3: #0f172a;
+  --border: #334155;
+  --divider: #334155;
+}
+
+@layer base {
+  * { border-color: #334155; }
+  html { color-scheme: dark; }
+  body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #475569; }
+  option { background-color: #1e293b; color: #f8fafc; }
+  input[type="datetime-local"], input[type="date"] { color-scheme: dark; }
+}
